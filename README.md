@@ -21,6 +21,18 @@ python -m http.server 8080
 
 > ⚠️ The **"Open Real Folder"** button (File System Access API) requires a local server AND Chrome/Edge. Opening `index.html` directly may block it due to CORS.
 
+## 🌐 Host on GitHub Pages
+
+This is a static site, so it needs no build step or dependencies.
+
+1. Push the project, including `.github/workflows/deploy-pages.yml`, to the `main` branch on GitHub.
+2. In the repository, open **Settings → Pages**.
+3. Under **Build and deployment**, choose **GitHub Actions** as the source.
+4. Open the **Actions** tab and wait for **Deploy to GitHub Pages** to finish.
+5. Visit the site URL shown in the workflow's deployment details (usually `https://<owner>.github.io/<repository>/`).
+
+Future pushes to `main` automatically publish updates. The site uses HTTPS, which is required for **Open Real Folder** in supported browsers.
+
 ---
 
 ## 📁 Project Structure
